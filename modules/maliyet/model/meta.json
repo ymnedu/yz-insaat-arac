@@ -1,0 +1,95 @@
+{
+  "modul": "maliyet",
+  "baslik": "İnşaat Maliyet Tahmini",
+  "gorev": "regresyon",
+  "hedef": "toplam_maliyet_TL",
+  "birim": "TL",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 301.0,
+      "max": 3500.0,
+      "medyan": 1805.5
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 8.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2019.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "A"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "Ankara"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 12881892.391708912,
+    "rmse": 17799535.195388924,
+    "r2": 0.9297419851579519
+  },
+  "taban": {
+    "mae": 54880855.1875,
+    "rmse": 67177969.7689659,
+    "r2": -0.0007654430510566357
+  },
+  "algoritma": "Gradient Boosting",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder + StandardScaler",
+    "hedef_donusumu": "yok",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "subsample": 0.85,
+    "min_samples_leaf": 2,
+    "random_state": 0
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model yalnızca yapay proje verileriyle eğitildiği için gerçek projelerde hatalı tahminler verebilir.",
+    "Eğitimde bulunmayan şehirlerde veya alan ve kat sayısı aralıklarının dışındaki projelerde tahminler güvenilir olmayabilir.",
+    "Malzeme fiyatlarının ve ekonomik koşulların zamanla değişmesi tahminlerin güncelliğini azaltabilir."
+  ],
+  "veri_ozeti": "cb48e7c0899c95d080988f4f68016b2f4165d539b307558a5c0b414a4bec1b46",
+  "paket_no": 2021232074,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-03"
+}
