@@ -1,0 +1,90 @@
+{
+  "modul": "sure",
+  "baslik": "Yapım Süresi Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sure_ay",
+  "birim": "ay",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 301.0,
+      "max": 3496.0,
+      "medyan": 1840.0
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 9.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2019.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "B"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "Konya"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 1.8875884584514722,
+    "rmse": 2.428682073760133,
+    "r2": 0.8739594032742761
+  },
+  "taban": {
+    "mae": 5.6335421875,
+    "rmse": 6.8656285986563175,
+    "r2": -0.007232495377234693
+  },
+  "algoritma": "Ridge",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder + StandardScaler",
+    "hedef_donusumu": "yok",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "alpha": 2.0
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model yalnızca yapay eğitim verileriyle hazırlandığı için gerçek inşaatların sürelerini aynı doğrulukla tahmin edemeyebilir.",
+    "Eğitimdeki alan ve kat sayısı aralıklarının dışına çıkan projelerde tahmin hatası artabilir.",
+    "Hava koşulları, iş gücü eksikliği ve tedarik gecikmeleri veri setinde yer almadığından tahminleri etkileyebilir."
+  ],
+  "veri_ozeti": "66e47d9fe743b783cc56de6d7c32c15d0cdaa2d8c2c52781033b856216457de6",
+  "paket_no": 2021232074,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-03"
+}
