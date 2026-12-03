@@ -1,0 +1,101 @@
+{
+  "modul": "sehim",
+  "baslik": "Kiriş Sehim Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sehim_mm",
+  "birim": "mm",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "malzeme",
+      "tip": "kategori",
+      "secenekler": [
+        "Ahşap",
+        "Beton",
+        "Çelik"
+      ],
+      "varsayilan": "Çelik"
+    },
+    {
+      "ad": "kesit_tipi",
+      "tip": "kategori",
+      "secenekler": [
+        "Dikdörtgen",
+        "HEA",
+        "IPE",
+        "T-Kesit"
+      ],
+      "varsayilan": "T-Kesit"
+    },
+    {
+      "ad": "aciklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 2.1,
+      "max": 12.0,
+      "medyan": 7.1
+    },
+    {
+      "ad": "yayili_yuk_kNm",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 5.1,
+      "max": 79.9,
+      "medyan": 38.35
+    },
+    {
+      "ad": "noktasal_yuk_kN",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 149.0,
+      "medyan": 54.45
+    },
+    {
+      "ad": "kesit_genislik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.1,
+      "max": 0.4,
+      "medyan": 0.24
+    },
+    {
+      "ad": "kesit_yukseklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.8,
+      "medyan": 0.54
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 3.99412839043403,
+    "rmse": 7.151297792053602,
+    "r2": 0.9212600418147733
+  },
+  "taban": {
+    "mae": 19.335857828125,
+    "rmse": 25.67746125197185,
+    "r2": -0.015148596548434146
+  },
+  "algoritma": "Ridge + log hedef",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder + StandardScaler",
+    "hedef_donusumu": "log",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "alpha": 2.0
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model yapay kiriş verileriyle eğitildiği için gerçek yapı elemanlarında aynı doğruluğu garanti etmez.",
+    "Eğitim verisinde olmayan malzemelerde, kesitlerde ve açıklık ya da yük aralıklarında tahmin hatası artabilir.",
+    "Mesnet koşulları, çatlak oluşumu ve uzun süreli sünme gibi davranışlar girdi olarak verilmediğinden sehim tahminleri yanıltıcı olabilir."
+  ],
+  "veri_ozeti": "1664c953167422aeb0ca85964cc1426176cb07b0fc12bae20d3f21842c6f86ec",
+  "paket_no": 2021232074,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-03"
+}
