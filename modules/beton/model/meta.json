@@ -1,0 +1,109 @@
+{
+  "modul": "beton",
+  "baslik": "Beton Dayanımı Tahmini",
+  "gorev": "regresyon",
+  "hedef": "dayanim_MPa",
+  "birim": "MPa",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "cimento_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 120.5,
+      "max": 537.5,
+      "medyan": 307.55
+    },
+    {
+      "ad": "curuf_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 299.1,
+      "medyan": 64.0
+    },
+    {
+      "ad": "kul_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 199.4,
+      "medyan": 0.0
+    },
+    {
+      "ad": "su_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 125.2,
+      "max": 224.0,
+      "medyan": 174.35000000000002
+    },
+    {
+      "ad": "superakiskan_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 19.83,
+      "medyan": 6.425
+    },
+    {
+      "ad": "iri_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 822.1,
+      "max": 1399.7,
+      "medyan": 1069.85
+    },
+    {
+      "ad": "ince_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 451.9,
+      "max": 869.9,
+      "medyan": 630.65
+    },
+    {
+      "ad": "yas_gun",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 3.0,
+      "max": 365.0,
+      "medyan": 28.0
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 3.502000721515289,
+    "rmse": 4.441511037049883,
+    "r2": 0.9362039317112254
+  },
+  "taban": {
+    "mae": 14.554163437500002,
+    "rmse": 17.595729105249163,
+    "r2": -0.0012602091284739103
+  },
+  "algoritma": "Gradient Boosting (guclu)",
+  "parametreler": {
+    "on_isleme": "StandardScaler (Pipeline icinde)",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "hedef_donusumu": "yok",
+    "n_estimators": 550,
+    "learning_rate": 0.04,
+    "max_depth": 3,
+    "subsample": 0.85,
+    "min_samples_leaf": 2,
+    "random_state": 0
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model yapay beton numuneleriyle egitildigi icin gercek santiyelerde ayni dogrulugu garanti etmez.",
+    "Egitim verisinin disindaki karisim miktarlari ve numune yaslarinda tahmin hatasi artabilir.",
+    "Karisim disindaki kur kosullari, uretim ve uygulama hatalari modelde acikca temsil edilmemistir."
+  ],
+  "veri_ozeti": "c2c18db79d429b6deb0ca7005a0af52314581d5f202b3d80775e0fa10c6eb1ce",
+  "paket_no": 2021232074,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-11"
+}
